@@ -1,0 +1,47 @@
+WARNING:root:No module named 'tensorflow': AdversarialDebiasing will be unavailable. To install, run:
+pip install 'aif360[AdversarialDebiasing]'
+WARNING:root:No module named 'tensorflow': AdversarialDebiasing will be unavailable. To install, run:
+pip install 'aif360[AdversarialDebiasing]'
+WARNING:root:No module named 'fairlearn': ExponentiatedGradientReduction will be unavailable. To install, run:
+pip install 'aif360[Reductions]'
+WARNING:root:No module named 'fairlearn': GridSearchReduction will be unavailable. To install, run:
+pip install 'aif360[Reductions]'
+WARNING:root:No module named 'inFairness': SenSeI and SenSR will be unavailable. To install, run:
+pip install 'aif360[inFairness]'
+WARNING:root:No module named 'fairlearn': GridSearchReduction will be unavailable. To install, run:
+pip install 'aif360[Reductions]'
+Dataset SHA-256: b21f3d81db8071257d5ff1deaeba1fd4303b62712e6fcc9715c7a86202cb5871
+Train/test counts:
+partition  age_group  label  count
+    train          0      0     43
+    train          0      1     62
+    train          1      0    167
+    train          1      1    428
+     test          0      0     18
+     test          0      1     26
+     test          1      0     72
+     test          1      1    184
+
+Metrics:
+           metric  baseline  mitigated     delta
+         accuracy  0.770000   0.760000 -0.010000
+balanced_accuracy  0.692857   0.673016 -0.019841
+        precision  0.805195   0.792373 -0.012822
+           recall  0.885714   0.890476  0.004762
+               F1  0.843537   0.838565 -0.004972
+          ROC_AUC  0.818201   0.816508 -0.001693
+              SPD -0.076705   0.010298  0.087003
+               DI  0.901818   1.013116  0.111298
+              EOD -0.045151  -0.006689  0.038462
+              AOD -0.022575   0.073044  0.095620
+
+Training label SPD: {'unweighted_SPD': -0.12885154061624648, 'reweighted_SPD': 0.0}
+
+Group metrics:
+    model       group  count  true_favorable_rate  predicted_favorable_rate      TPR      FPR
+ baseline    under_25     44             0.590909                  0.704545 0.846154 0.500000
+ baseline 25_and_over    256             0.718750                  0.781250 0.891304 0.500000
+mitigated    under_25     44             0.590909                  0.795455 0.884615 0.666667
+mitigated 25_and_over    256             0.718750                  0.785156 0.891304 0.513889
+
+Confusion matrices (rows true [0,1], columns predicted [0,1]): {'baseline': [[45, 45], [24, 186]], 'mitigated': [[41, 49], [23, 187]]}

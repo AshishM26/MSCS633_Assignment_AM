@@ -1,0 +1,7 @@
+{
+  "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/statlog/german/german.data",
+  "retrieved_utc": "2026-11-29T20:34:52.315228+00:00",
+  "sha256": "b21f3d81db8071257d5ff1deaeba1fd4303b62712e6fcc9715c7a86202cb5871",
+  "license": "CC BY 4.0",
+  "attribution": "Hofmann, H. (1994). Statlog (German Credit Data). UCI Machine Learning Repository. https://doi.org/10.24432/C5NC77"
+}
