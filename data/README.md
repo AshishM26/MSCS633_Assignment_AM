@@ -1,2 +1,0 @@
-# Data provenance
-Run `python scripts/download_german_credit.py` to obtain the original UCI `german.data`. The source URL, retrieval date, SHA-256 and attribution are recorded in `provenance.json`. Raw data is not committed. Offline, obtain the original file from the URL in the script and place it in `data/raw/german.data`; document its source and hash in `data/provenance.json`. The loader rejects deviations rather than synthesizing records. UCI lists this dataset under CC BY 4.0: https://archive.ics.uci.edu/dataset/144/statlog+german+credit+data.

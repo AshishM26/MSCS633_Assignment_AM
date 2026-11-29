@@ -3,3 +3,10 @@ __pycache__/
 .pytest_cache/
 data/raw/
 *.pyc
+
+# Local documentation and guidance notes
+/README.md
+/data/README.md
+/evidence/SCREENSHOTS.md
+/paper/paper_outline.md
+/results/interpretation.md
