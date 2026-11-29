@@ -1,10 +1,15 @@
 {
-  "experiment_console.txt": "e3747fe53c22048b65e5a8c0bc6a0deb087722fbc4d6b8969cbd33c19e2524a6",
-  "fairness_comparison.png": "ab5162cd97e136925256f016795ad3fa81f3ea3efb5e2ced967a6f72be703cab",
-  "group_counts.csv": "dbd48fb280641ae12476f9542eaaa13d84dea8626c2fce2795659fcbecb5b43a",
-  "group_metrics.csv": "3ecfb7aa4849d454d8cb9f3173e61aa1cadeb7c7eb0de7fab032d5628949508b",
-  "interpretation.md": "a8715c7d54c60a506fd8cc320e2928829915881e66e34d39ec889e1f1669d36f",
-  "metrics.json": "42eb901472a035f563a71f7d8bf8a98801f290515a51bb68078c0853a6324354",
-  "metrics_comparison.csv": "b7a645a02d93549bc7762101eca59be2ab005c73b4454de7803bfa88ca90cf36",
-  "performance_comparison.png": "49f4e279cac7c1d4e93afac2826c720ea533a35a3c596cd5144d2bccc8fd2ecc"
+  "schema_version": 1,
+  "required": {
+    "experiment_console.txt": "e3747fe53c22048b65e5a8c0bc6a0deb087722fbc4d6b8969cbd33c19e2524a6",
+    "fairness_comparison.png": "ab5162cd97e136925256f016795ad3fa81f3ea3efb5e2ced967a6f72be703cab",
+    "group_counts.csv": "dbd48fb280641ae12476f9542eaaa13d84dea8626c2fce2795659fcbecb5b43a",
+    "group_metrics.csv": "3ecfb7aa4849d454d8cb9f3173e61aa1cadeb7c7eb0de7fab032d5628949508b",
+    "metrics.json": "42eb901472a035f563a71f7d8bf8a98801f290515a51bb68078c0853a6324354",
+    "metrics_comparison.csv": "b7a645a02d93549bc7762101eca59be2ab005c73b4454de7803bfa88ca90cf36",
+    "performance_comparison.png": "49f4e279cac7c1d4e93afac2826c720ea533a35a3c596cd5144d2bccc8fd2ecc"
+  },
+  "optional": {
+    "interpretation.md": "a8715c7d54c60a506fd8cc320e2928829915881e66e34d39ec889e1f1669d36f"
+  }
 }
